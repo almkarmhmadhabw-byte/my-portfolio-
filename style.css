@@ -1,0 +1,70 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+#nav {
+  display: flex;
+  justify-content: space-around;
+}
+
+div a {
+  text-decoration: none;
+  color: #009CFF;
+}
+
+div a:hover {
+  background-color: #009CFF;
+  font-size: 20px;
+  color: #3A3C4C;
+  transition: 1s;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 10px 10px 10px rgba(0, 166, 255, 1);
+}
+
+.card-header {
+  background-color: #093160;
+  padding: 20px;
+  color: #fFF;
+}
+
+.card-body {
+   
+  background-color: #092649;
+  padding: 20px;
+  color: #fff;
+}
+
+.card-footer {
+  background-color: #093160;
+  color: #fff;
+  padding: 20px;
+}
+
+.contact-card {
+  background-color: #071b3a;
+  border: 1px solid #123d70;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 100, 255, 0.25);
+}
+
+.contact-card .form-control {
+  font-size: 16px;
+}
+
+#up {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 50px;
+  height: 50px;
+  display: none;
+  z-index: 1000;
+  background-color: #00096D;
+  color: #fFF;
+}
